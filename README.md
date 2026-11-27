@@ -1,32 +1,28 @@
-# Hi, I'm Abhinav 👋
+# Hi, I'm Abhinav
 
-Full-stack developer & final-year CS student at **VIT**. I build web and AI products from prototype to deployed systems.
+I'm a final-year Computer Science student at VIT, interested in **cloud engineering, DevOps, software development, and AI systems**.
 
-**React · Next.js · Node.js · TypeScript · Python · Docker · AWS · RAG**
+I enjoy building applications end to end and understanding how they are deployed, secured, and operated.
 
----
+- **Software Engineering:** Python, JavaScript/TypeScript, React, Next.js, Node.js, FastAPI
+- **Cloud & Infrastructure:** AWS, Terraform, Docker
+- **Currently exploring:** Azure, Kubernetes, CI/CD, GitOps, AI Infrastructure and LLMOps
 
-### 🔨 Featured projects
+## Featured Projects
 
-| Project | What it does |
-|--------|----------------|
-| [**LegalTrace**](https://github.com/abhinav429/LegalTrace) | Legal AI app with RAG, PostgreSQL, Prisma |
-| [**AI Cooking**](https://github.com/abhinav429/ai-cooking) | Pantry-based meal recommendations |
-| [**PageTalk**](https://github.com/abhinav429/PageTalk) | PDF → voice AI with source-cited answers |
-| [**Collab Code**](https://github.com/abhinav429/collab-code) | Real-time collaborative code editor — Socket.IO, Yjs, Docker, AWS |
+| Project | Highlights |
+|---|---|
+| [InsightAgent](https://github.com/abhinav429/InsightAgent) | LangGraph analytics agent with MCP tools, guardrails and evaluations |
+| [Collab Code](https://github.com/abhinav429/collab-code) | Real-time collaborative code editor using Yjs, Socket.IO and Docker |
+| [LegalTrace](https://github.com/abhinav429/LegalTrace) | Document intelligence application using Next.js, PostgreSQL and pgvector |
 
----
+## Experience & Research
 
-### 💼 Experience highlights
+- **VHELP:** Co-founded a student platform serving 1,000+ users.
+- **Swanly AI:** Full-stack development internship involving React Native, authentication and web performance optimization.
+- **VIT Research:** Co-authored an Elsevier publication on efficient real-time colorectal polyp detection.
 
-- **Swanly** — React Native + Next.js intern 
-- **CCPS, VIT** — Co-authored Elsevier paper on real-time polyp detection (YOLO, computer vision)
-- **VHELP** — Founded campus platform serving **1000+ users**
+## Connect
 
----
-
-### 🔗 Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=vercel&logoColor=white)](https://abhinav-portfolio-website-lime.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinavy7/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yabhinav1807@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/abhinavy7/)
+- [Portfolio](https://abhinav-portfolio-website-lime.vercel.app/)
